@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Enquête de satisfaction Blackstore</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <style>
+    body { font-family: system-ui, sans-serif; }
+  </style>
+  <script>
+    function handleSubmit(e){
+      e.preventDefault();
+      alert("Merci pour votre réponse ! (Les données peuvent être reliées à un service comme Formspree ou Google Sheets pour une vraie collecte.)");
+      e.target.reset();
+    }
+  </script>
+</head>
+<body class="bg-gray-100">
+  <main class="max-w-3xl mx-auto p-6">
+    <h1 class="text-2xl font-bold mb-4">ENQUÊTE DE SATISFACTION BLACKSTORE</h1>
+    <form class="bg-white p-6 rounded-2xl shadow space-y-6" onsubmit="handleSubmit(event)">
+      <div>
+        <label class="block mb-1 font-medium">Code postal :</label>
+        <input type="text" name="code_postal" class="w-full border rounded p-2" required />
+      </div>
+
+      <div>
+        <label class="block mb-1 font-medium">Sexe :</label>
+        <div class="space-x-4">
+          <label><input type="radio" name="sexe" value="Homme" required> Homme</label>
+          <label><input type="radio" name="sexe" value="Femme"> Femme</label>
+          <label><input type="radio" name="sexe" value="Autres"> Autres</label>
+        </div>
+      </div>
+
+      <div>
+        <label class="block mb-1 font-medium">Âge :</label>
+        <div class="space-x-4">
+          <label><input type="radio" name="age" value="Moins de 18 ans" required> Moins de 18 ans</label>
+          <label><input type="radio" name="age" value="19-30 ans"> 19-30 ans</label>
+          <label><input type="radio" name="age" value="31-50 ans"> 31-50 ans</label>
+          <label><input type="radio" name="age" value="Plus de 51 ans"> Plus de 51 ans</label>
+        </div>
+      </div>
+
+      <div>
+        <label class="block mb-1 font-medium">1. Comment évaluez-vous l’accueil à votre arrivée en magasin ?</label>
+        <div class="space-x-4">
+          <label><input type="radio" name="q1" value="Très bon accueil" required> Très bon accueil</label>
+          <label><input type="radio" name="q1" value="Bon accueil"> Bon accueil</label>
+          <label><input type="radio" name="q1" value="Mauvais accueil"> Mauvais accueil</label>
+          <label><input type="radio" name="q1" value="Très mauvais accueil"> Très mauvais accueil</label>
+        </div>
+      </div>
+
+      <div>
+        <label class="block mb-1 font-medium">2. Le personnel est-il facilement disponible pour répondre à vos besoins ?</label>
+        <div class="space-x-4">
+          <label><input type="radio" name="q2" value="Oui" required> Oui</label>
+          <label><input type="radio" name="q2" value="Non"> Non</label>
+          <label><input type="radio" name="q2" value="Pas suffisamment"> Pas suffisamment</label>
+          <label><input type="radio" name="q2" value="Autres"> Autres</label>
+        </div>
+      </div>
+
+      <div>
+        <label class="block mb-1 font-medium">3.a. Comment qualifieriez-vous l’aide et les conseils de nos vendeurs en cabine d’essayage ?</label>
+        <div class="space-x-4">
+          <label><input type="radio" name="q3a" value="Très satisfaisante" required> Très satisfaisante</label>
+          <label><input type="radio" name="q3a" value="Satisfaisante"> Satisfaisante</label>
+          <label><input type="radio" name="q3a" value="Insatisfaisante"> Insatisfaisante</label>
+          <label><input type="radio" name="q3a" value="Très insatisfaisante"> Très insatisfaisante</label>
+        </div>
+      </div>
+
+      <div>
+        <label class="block mb-1 font-medium">3.b. Comment qualifieriez-vous l’aide et les conseils de nos vendeurs en magasin ?</label>
+        <div class="space-x-4">
+          <label><input type="radio" name="q3b" value="Très satisfaisante" required> Très satisfaisante</label>
+          <label><input type="radio" name="q3b" value="Satisfaisante"> Satisfaisante</label>
+          <label><input type="radio" name="q3b" value="Insatisfaisante"> Insatisfaisante</label>
+          <label><input type="radio" name="q3b" value="Très insatisfaisante"> Très insatisfaisante</label>
+        </div>
+      </div>
+
+      <div>
+        <label class="block mb-1 font-medium">4. La présence des vendeurs a-t-elle enrichi votre expérience d’achat ?</label>
+        <div class="space-y-2">
+          <label><input type="radio" name="q4" value="Oui" required> Oui, je reviendrai pour la qualité des conseils</label><br>
+          <label><input type="radio" name="q4" value="Plus ou moins"> Plus ou moins, je n’ai pas eu besoin d’aide</label><br>
+          <label><input type="radio" name="q4" value="Non"> Non, les vendeurs n’ont pas su cibler ma recherche</label>
+        </div>
+      </div>
+
+      <div>
+        <label class="block mb-1 font-medium">5. Selon vous, quel est le point que nous devrions améliorer ?</label>
+        <textarea name="q5" class="w-full border rounded p-2"></textarea>
+      </div>
+
+      <div>
+        <label class="block mb-1 font-medium">6. Comment qualifieriez-vous l’esprit d’équipe et la coopération entre le personnel ?</label>
+        <div class="space-x-4">
+          <label><input type="radio" name="q6" value="Excellent esprit d’équipe" required> Excellent</label>
+          <label><input type="radio" name="q6" value="Bon esprit d’équipe"> Bon</label>
+          <label><input type="radio" name="q6" value="Mauvais esprit d’équipe"> Mauvais</label>
+          <label><input type="radio" name="q6" value="Très mauvais esprit d’équipe"> Très mauvais</label>
+        </div>
+      </div>
+
+      <div>
+        <label class="block mb-1 font-medium">7.a. Votre expérience en caisse s’est-elle bien passée ?</label>
+        <div class="space-x-4">
+          <label><input type="radio" name="q7a" value="Oui" required> Oui</label>
+          <label><input type="radio" name="q7a" value="Non"> Non</label>
+        </div>
+        <textarea name="q7a_precisions" placeholder="Si non, précisez" class="w-full border rounded p-2 mt-2"></textarea>
+      </div>
+
+      <div>
+        <label class="block mb-1 font-medium">7.b. Je n’ai pas effectué d’achat ce jour, pourquoi ?</label>
+        <textarea name="q7b" class="w-full border rounded p-2"></textarea>
+      </div>
+
+      <div>
+        <label class="block mb-1 font-medium">8. Souhaitez-vous partager un retour sur votre expérience client ?</label>
+        <textarea name="q8" class="w-full border rounded p-2"></textarea>
+      </div>
+
+      <button type="submit" class="bg-black text-white px-4 py-2 rounded">Envoyer</button>
+    </form>
+  </main>
+</body>
+</html>
